@@ -1,0 +1,10 @@
+obj/
+*.o
+
+os_app
+
+.DS_Store
+
+.vscode/
+.idea/
+*.swp

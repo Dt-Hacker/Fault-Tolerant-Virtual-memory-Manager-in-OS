@@ -1,0 +1,15 @@
+BasedOnStyle: Google
+IndentWidth: 4       # 4 spaces per indent
+UseTab: Never        # force spaces, no real tab characters
+
+# Braces on same line
+BreakBeforeBraces: Attach
+
+# Allow short constructs on one line
+AllowShortBlocksOnASingleLine: false
+AllowShortIfStatementsOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+# AllowShortFunctionsOnASingleLine:false
+
+# Wider line length
+ColumnLimit: 120
